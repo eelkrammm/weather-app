@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="src/output.css" rel="stylesheet" />
+  </head>
+  <body
+    class="bg-slate-900 text-slate-50 p-10 flex justify-center items-center"
+  >
+    <div
+      id="main-container"
+      class="w-100 bg-[#1a3d63]/70 backdrop-blur-md border border-white/20 rounded-xl shadow-lg p-10 flex flex-col gap-5"
+    >
+      <h1 class="text-2xl font-bold text-center">Weather App</h1>
+      <div id="weather-main" class="flex flex-col gap-5"></div>
+
+      <div id="search-container" class="flex gap-5 justify-center items-center">
+        <select
+          class="cursor-pointer bg-[#1a3d63] text-white p-2 rounded-lg border border-white/20 outline-none focus:ring-2 focus:ring-blue-500 w-1/2"
+        >
+          <option name="city" value=""></option>
+          <option name="city" value="new york">New York</option>
+          <option name="city" value="chicago">Chicago</option>
+          <option name="city" value="paris">Paris</option>
+          <option name="city" value="tokyo">Tokyo</option>
+          <option name="city" value="los angeles">Los Angeles</option>
+
+          <option name="city" value="london">London</option>
+        </select>
+        <button
+          id="get-weather-btn"
+          class="bg-[#1a3d63] text-white p-2 rounded-lg border border-white/20 cursor-pointer hover:scale-105 duration-300 shadow-lg"
+        >
+          Get Weather
+        </button>
+      </div>
+      <footer
+        class="w-full mt-10 py-6 bg-[#1a3d63]/60 backdrop-blur-md border-t border-white/10"
+      >
+        <div
+          class="max-w-4xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-300"
+        >
+          <div class="text-center md:text-left">
+            <p class="font-medium text-white/90">
+              FreeCodeCamp Weather Project
+            </p>
+            <p>
+              Created by
+              <span class="text-blue-400 font-semibold italic"
+                >Adinda Puja Puspita</span
+              >
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col items-center md:items-end text-xs opacity-70 hover:opacity-100 transition-opacity"
+          >
+            <p>Icons provided by:</p>
+            <div class="flex gap-2">
+              <a
+                href="https://www.flaticon.com"
+                target="_blank"
+                class="hover:text-blue-300 underline"
+                >Flaticon</a
+              >
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
